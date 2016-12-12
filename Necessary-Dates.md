@@ -36,10 +36,10 @@ I think the only date we don’t need to access (and shouldn’t be accessible t
 
 ## Original Programmer
 
-I look for:
-1.       Content item start dates (https://github.com/CourseImprovement/DueDateAdjustment/blob/master/src/topic.js#L330)
-2.       Content item end dates
-3.       Discussion Start and end dates (but not lock dates)
-4.       Module start and end dates
+I look for
+1. Content item start dates (https://github.com/CourseImprovement/DueDateAdjustment/blob/master/src/topic.js#L330)
+2. Content item end dates
+3. Discussion Start and end dates (but not lock dates)
+4. Module start and end dates
  
 I believe those were the ones.
