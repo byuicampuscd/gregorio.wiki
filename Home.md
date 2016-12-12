@@ -7,3 +7,5 @@ Course Support goes through a very manual process to change and prepare dates fo
 
 Make a tool that will automate date changing to the best and stable way possible.
 
+# Ideal
+The most ideal date changing tool will be something that can be imported into a course.  This way it is faster and includes all the features that might be excluded in a course export.  This could feature browser automation or something internal that uses the APIs.  The APIs of Brightspace are unpredictable and undocumented, so the faster way might be through browser automation.  But then the browser automation depends on the classes and IDs that D2L has with Brightspace.
