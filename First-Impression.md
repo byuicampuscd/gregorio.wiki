@@ -1,0 +1,1 @@
+The first proof of concept tool that will probably be the most useful is changing the dates of a reference course export.  The course export will contain all the dates in XML format.
